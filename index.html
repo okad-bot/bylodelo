@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>БылоДело: пришлите ссылку на альбом — получите свёрстанную фотокнигу</title>
+<meta name="description" content="Пришлите ссылку на альбом из Google Photos, iCloud или Яндекс.Диска и получите фотокнигу, свёрстанную вручную. Я выбираю лучшие кадры и собираю каждую страницу сама." />
+<link rel="canonical" href="https://bylodelo.com/" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#f4f0e8" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://bylodelo.com/" />
+<meta property="og:title" content="БылоДело: ваши фотографии заслуживают большего, чем галерея в телефоне" />
+<meta property="og:description" content="Пришлите фотографии и получите красиво свёрстанную книгу. Я отбираю кадры, верстаю и отдаю готовое: с вас только альбом." />
+<meta property="og:site_name" content="БылоДело" />
+<meta property="og:locale" content="ru_RU" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://bylodelo.com/#organization",
+  "name": "БылоДело",
+  "url": "https://bylodelo.com",
+  "description": "БылоДело верстает фотокниги из фотографий с вашего телефона. Пришлите ссылку на альбом и получите первый черновик за 48 часов.",
+  "email": "hello@bylodelo.com",
+  "inLanguage": "ru-RU"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ru-RU",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Как это работает?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Вы оставляете заявку, присылаете ссылку на альбом или архив, получаете первый черновик за 48 часов или быстрее, просите правки, печатаете, если захотите."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно прислать ссылку на iCloud или Google Photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, так проще всего. Подойдёт ссылка на iCloud, Google Photos, Google Drive или Яндекс.Диск, можно и архивом на почту. На айфоне выделите фотографии, нажмите «Поделиться», затем «Скопировать ссылку iCloud». Общий альбом лучше не использовать: Apple сжимает в нём фотографии, и в печати они выходят мягкими."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько фотографий присылать?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "До 300 фотографий одной ссылкой или архивом. Лучшие кадры для страниц я выберу сама. Альбом больше? Можно прислать до 3000 за +$25."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Вы используете нейросети?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Только чтобы разобрать фотографии по папкам. Я никогда не меняю и не дорисовываю ваши кадры. Каждую страницу верстает и проверяет человек."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько это стоит?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Маленькая книга до 30 страниц — $29, большая до 100 страниц — $79, обе в PDF, отбор фотографий и два круга правок включены. Печать оплачивается отдельно, после того как вы утвердите книгу."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько стоит печать?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Оплачивается после того, как вы утвердите книгу. Твёрдая обложка: $69 за маленькую книгу, $119 за большую. Разворот без сгиба: $129 или $199. Дополнительный экземпляр для родных — $69."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "А если вёрстка не понравится?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Напишите своими словами, что поправить. Два круга правок включены, каждый следующий — $25. Первый черновик не понравился и править не хочется? Вернём деньги полностью. Как только вы просите правки, следующая версия считается вторым черновиком и возврат уже не действует."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли разбираться в редакторе?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Никаких редакторов, шаблонов и перетаскивания мышкой. Вы просто отвечаете на моё письмо."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Мои фотографии никто не увидит?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Фотографии используются только для вашей книги и удаляются после того, как вы её получите. Если вы брали только PDF, они удаляются через 30 дней после отправки. Удалить сразу можно по вашей просьбе в любой момент."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Когда я получу книгу?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Первый черновик приходит за 48 часов или быстрее после того, как фотографии у меня. На правки у вас неделя. После того как вы утвердите книгу, печать занимает 3–5 рабочих дней, плюс доставка."
+      }
+    }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1"/>
+<link rel="stylesheet" href="home.css?v=1"/>
+<link rel="stylesheet" href="desktop.css?v=1" media="(min-width:1024px)"/>
+<link rel="stylesheet" href="hero.css?v=1"/>
+<style>.o2-side,.d-only{display:none}</style>
+<style>
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.hero-rv-on .hero-sub{margin-left:auto;margin-right:auto;max-width:520px}
+.hero-order{background:#fff!important;color:var(--olive)!important;border:1px solid #fff!important;opacity:1!important;font-weight:600}
+@media(max-width:700px){.hero-btns{flex-direction:column}.hero-btns .button{width:100%;justify-content:center}}
+</style><style>
+.bksec{text-align:center}
+.bk-label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#7a7f78;margin:22px 0 10px;text-align:left;max-width:1040px;margin-left:auto;margin-right:auto}
+.bk-grid{display:grid;gap:22px 16px;max-width:1040px;margin:0 auto;text-align:left}
+.bk-grid-big{grid-template-columns:1fr 1fr}.bk-grid-small{grid-template-columns:repeat(4,1fr)}
+.bk-card{display:block;text-decoration:none;color:var(--ink)}.bk-card a{text-decoration:none;color:inherit}
+.bk-box{display:block;background:#EFEDE2;border-radius:12px;padding:7% 8%;overflow:hidden}
+.bk-vid{width:100%;aspect-ratio:800/474;display:block;object-fit:cover;background:#EFEDE2}
+.bk-name{display:block;font-family:var(--serif);font-size:1.2rem;line-height:1.1;margin-top:10px}
+.bk-big .bk-name{font-size:1.55rem}
+.bk-from{display:block;font-size:.85rem;color:#6b6b63;margin-top:3px}
+.bk-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}.bk-row .bk-name{margin-top:0}.bk-buy{flex:none;width:auto!important;margin:0!important;color:#fff!important;padding:11px 18px;font-size:.92rem;white-space:nowrap}
+.bk-small{text-align:center}.bk-buy2{display:block;text-align:center;margin-top:8px;font-size:.85rem;font-weight:600;color:var(--olive);border:1.5px solid var(--olive);border-radius:999px;padding:6px 12px}
+.bk-small .bk-box{padding:6% 6%}
+@media(max-width:700px){.bk-grid-big{grid-template-columns:1fr;gap:28px}.bk-grid-small{grid-template-columns:1fr 1fr;gap:20px 12px}
+.bk-small .bk-name{font-size:1rem}.bk-buy2{font-size:.78rem;padding:5px 10px}}
+</style><style>.styles-loop{max-width:640px;margin:16px auto 18px}@media(min-width:901px){.how2-chips{max-width:760px!important;flex-wrap:nowrap!important}.styles-section .styles-img{max-width:560px}}.styles-loop img,.styles-loop video{width:100%;height:auto;display:block;border-radius:14px}.o2-sec{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#7a7f78;margin:14px 0 6px;text-align:left}.bk-corp{grid-column:1/-1;display:grid;grid-template-columns:calc(25% - 12px) 1fr;gap:18px;align-items:center;text-decoration:none;color:var(--ink);margin-top:6px}.bk-corp-ph{display:flex;align-items:center;justify-content:center;aspect-ratio:800/474;background:#EFEDE2;border:1.5px dashed rgba(32,48,39,.25);border-radius:12px;color:#7a7f78;font:600 .78rem var(--sans);letter-spacing:.08em;text-transform:uppercase}.bk-corp-t{text-align:left}.bk-corp .bk-buy2{display:inline-block;margin-top:10px}@media(max-width:700px){.bk-corp{grid-template-columns:1fr;gap:4px}.bk-corp-t{text-align:center}.bk-corp .bk-name{font-size:1.2rem!important}}.designer-v2{background:#fff}.o2-doubts{list-style:none;padding:0;margin:12px 0 8px;font-size:.86rem;line-height:1.45;color:#2f3a31;text-align:left}.o2-doubts li{position:relative;padding:0 0 0 22px;margin:4px 0}.o2-doubts li:before{content:"";position:absolute;left:2px;top:.35em;width:12px;height:7px;border-left:2px solid var(--olive,#5b6b4f);border-bottom:2px solid var(--olive,#5b6b4f);transform:rotate(-45deg)}.o2-contact{font-size:.8rem;color:#6f756f;text-align:center;margin:6px 0 0}.o2-contact a{color:inherit}.bk-corp-img{border:0!important;overflow:hidden;background:none!important}.bk-corp-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}.bk-case{display:block;margin-top:8px;font-size:.86rem;color:#5d635d;font-style:italic}.o2-done{text-align:center;margin:12px 0 0}.o2-done[hidden]{display:none!important}</style></head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="БылоДело, на главную"><svg class="bd-flower" width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="10" r="5" fill="#5f6d60" opacity=".85"/><circle cx="22" cy="14" r="5" fill="#5f6d60" opacity=".7"/><circle cx="20" cy="21" r="5" fill="#5f6d60" opacity=".6"/><circle cx="12" cy="21" r="5" fill="#5f6d60" opacity=".7"/><circle cx="10" cy="14" r="5" fill="#5f6d60" opacity=".85"/><circle cx="16" cy="16" r="3" fill="#d4a647"/></svg><span class="hi">Было</span>Дело</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+      <a href="#how">Как это&nbsp;работает</a>
+      <a href="#books">Книги</a>
+      <a href="#print">Печать</a>
+      <a href="#pricing">Цены</a>
+      <a class="nav-cta" href="#pricing">Заказать</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero hero-video hero-rv-on">
+      <div class="hero-copy">
+        <p class="hero-kicker">Фотокниги, свёрстанные вручную</p>
+        <h1>Галерея в&nbsp;телефоне,<br/> <i><mark class="hero-mark">собранная в&nbsp;книгу.</mark></i></h1>
+        <p class="hero-sub">Пришлите ссылку на&nbsp;альбом. Я&nbsp;выбираю лучшие кадры и&nbsp;верстаю каждую страницу вручную. Первый черновик за&nbsp;48&nbsp;часов.</p>
+        <div class="hero-btns"><a class="button hero-button hero-order" href="#pricing">Заказать книгу, от&nbsp;$29 <span>&rarr;</span></a></div>
+        <div class="hero-stats"><div><b>$29</b><span>книга в&nbsp;PDF</span></div><div><b>+$69</b><span>напечатать</span></div><div><b>48&nbsp;часов</b><span>первый черновик</span></div></div>
+      </div>
+      <div class="hero-rv" aria-label="Книги БылоДело и отзывы">
+        <figure class="rv-card"><img src="assets/shelf-bookcase.jpg" alt="Полка с фотокнигами" width="1103" height="1426" fetchpriority="high" /><span class="rv-chip">Каждая глава</span></figure>
+        <figure class="rv-card rv-has"><button type="button" class="rv-hit" aria-label="Показать отзыв"></button><img src="assets/hero-sailbeyondcancer.jpg" alt="Книга о сезоне парусного клуба" width="960" height="1280" /><blockquote class="rv-ov">«Очень нравится. Хочу делать такую каждый год.»</blockquote><span class="rv-chip">Путешествие <span class="rv-stars" aria-label="5 звёзд">★★★★★</span></span><span class="rv-pill">Отзыв</span></figure>
+        <figure class="rv-card rv-quote-card"><blockquote class="rv-big">«Я и&nbsp;забыла, какой он&nbsp;был крошечный. Такая радость.»</blockquote><span class="rv-chip">Про малыша <span class="rv-stars" aria-label="5 звёзд">★★★★★</span></span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-bed.jpg" alt="Книга о малыше, открытая на кровати" width="900" height="1200" /><span class="rv-chip">Про малыша</span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-hello-eva.jpg" alt="Книга о новорождённой на столике" width="900" height="1200" loading="lazy" /><span class="rv-chip">Новорождённый</span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-table.jpg" alt="Книга на кухонном столе" width="900" height="1200" loading="lazy" /><span class="rv-chip">Два месяца</span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-grandma.jpg" alt="Бабушка листает семейную книгу" width="900" height="1200" loading="lazy" /><span class="rv-chip">Семейная книга</span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-by-the-water.jpg" alt="Книга о путешествии" width="900" height="1200" loading="lazy" /><span class="rv-chip">Путешествие</span></figure>
+        <figure class="rv-card"><img src="assets/hero-book-picnic.jpg" alt="Две книги, открытые на пледе" width="900" height="1200" loading="lazy" /><span class="rv-chip">Семейная книга</span></figure>
+        <figure class="rv-card"><img src="assets/social-1.jpg" alt="Книга про первый год" width="600" height="800" loading="lazy" /><span class="rv-chip">Первый год</span></figure>
+      </div>
+    </section>
+
+
+    <div class="trust-strip"><span>💸 Полный возврат, если первый черновик не&nbsp;понравится</span><span>👀 Ничего не&nbsp;печатается, пока вы&nbsp;не&nbsp;скажете «да»</span><span>💌 Вы&nbsp;пишете мне, а&nbsp;не&nbsp;службе поддержки</span><span>📦 Проверяю каждую страницу перед печатью</span></div>
+
+    <!-- SHOP -->
+    <section class="section bksec" id="books">
+      <h2><span class="hi">Л</span>юбой момент вашей жизни достоин того, чтобы его&nbsp;напечатали.</h2>
+      <p class="bk-label">Чаще всего заказывают</p>
+      <div class="bk-grid bk-grid-big">
+        <div class="bk-card bk-big"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/eva_baby_book.jpg"><source src="assets/flips/eva_baby_book.mp4" type="video/mp4" /></video></span><div class="bk-row"><div class="bk-meta"><span class="bk-name">Первый год малыша</span><span class="bk-from">Маленькая&nbsp;$29 · Большая&nbsp;$79</span></div><a class="button button-dark bk-buy" href="#pricing" data-pick-type="Первый год малыша">Заказать, от $29 &rarr;</a></div></div>
+        <div class="bk-card bk-big"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/travel_book.jpg"><source src="assets/flips/travel_book.mp4" type="video/mp4" /></video></span><div class="bk-row"><div class="bk-meta"><span class="bk-name">Книга о путешествии</span><span class="bk-from">Маленькая&nbsp;$29 · Большая&nbsp;$79</span></div><a class="button button-dark bk-buy" href="#pricing" data-pick-type="Путешествие">Заказать, от $29 &rarr;</a></div></div>
+      </div>
+      <p class="bk-label">Ещё книги</p>
+      <div class="bk-grid bk-grid-small">
+        <a class="bk-card bk-small" href="#pricing" data-pick-type="История любви"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/love_book.jpg"><source src="assets/flips/love_book.mp4" type="video/mp4" /></video></span><span class="bk-name">История любви</span><span class="bk-buy2">Заказать, от&nbsp;$29 &rarr;</span></a>
+        <a class="bk-card bk-small" href="#pricing" data-pick-type="Подарок"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/birthday_book.jpg"><source src="assets/flips/birthday_book.mp4" type="video/mp4" /></video></span><span class="bk-name">Книга ко дню рождения</span><span class="bk-buy2">Заказать, от&nbsp;$29 &rarr;</span></a>
+        <a class="bk-card bk-small" href="#pricing" data-pick-type="Семейный альбом за год"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/eva_family_book.jpg"><source src="assets/flips/eva_family_book.mp4" type="video/mp4" /></video></span><span class="bk-name">Семейная книга</span><span class="bk-buy2">Заказать, от&nbsp;$29 &rarr;</span></a>
+        <a class="bk-card bk-small" href="#pricing" data-pick-type="Другое"><span class="bk-box"><video class="bk-vid" data-flip muted loop playsinline preload="metadata" poster="assets/flips/bestie_magazine.jpg"><source src="assets/flips/bestie_magazine.mp4" type="video/mp4" /></video></span><span class="bk-name">Журнал про подруг</span><span class="bk-buy2">Заказать, от&nbsp;$29 &rarr;</span></a>
+        <a class="bk-corp" href="#pricing" data-pick-type="Корпоративный альбом">
+          <span class="bk-corp-ph bk-corp-img"><img src="assets/hero-sailbeyondcancer.jpg" alt="Книга о сезоне парусного клуба" width="900" height="1200" loading="lazy" /></span>
+          <span class="bk-corp-t"><span class="bk-name">Корпоративный альбом</span><span class="bk-from">Для компании, команды, клуба или&nbsp;школы. Ваш год, ваши люди, ваш логотип.</span><span class="bk-case">Парусный клуб, книга сезона, 46&nbsp;страниц. «Хочу делать такую каждый год.»</span><span class="bk-buy2">Заказать, от&nbsp;$29 &rarr;</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- STYLES -->
+    <section class="section styles-section">
+      <h2 class="v-styles"><span class="hi">В</span>аши воспоминания, <span class="hi">к</span>расиво&nbsp;свёрстанные.</h2>
+      <div class="styles-img"><picture><source srcset="assets/gallery-to-book.webp" type="image/webp" /><img src="assets/gallery-to-book.jpg" alt="Фотографии из галереи телефона превращаются в разворот книги" width="1200" height="880" loading="lazy" /></picture></div>
+      <a class="button button-dark" href="#pricing">Попробовать на&nbsp;своих фото <span>&rarr;</span></a>
+    </section>
+
+    <!-- DESIGNER -->
+    <section class="section designer-v2" id="olga">
+      <div class="designer-v2-wrap">
+        <div class="designer-v2-img"><picture><source srcset="assets/v2/mom_daysathome.webp" type="image/webp" /><img src="assets/v2/mom_daysathome.jpg" alt="Ольга читает книгу вместе с дочкой" width="900" height="1200" loading="lazy" /></picture></div>
+        <div class="designer-v2-copy">
+          <h2 class="olga-h"><span class="hi">Р</span>азбирает программа. <span class="hi">В</span>ерстает&nbsp;человек.</h2>
+          <p class="quote">«10&nbsp;лет веду дизайн-студию. Когда родилась дочь, ничего готового не&nbsp;показалось достаточно хорошим, и&nbsp;я&nbsp;сделала её&nbsp;книгу сама.»</p>
+          <p class="founder-name">Ольга, основательница и&nbsp;мама</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="section how3" id="how" aria-label="Как это работает">
+      <h2><span class="hi">К</span>ак это&nbsp;работает</h2>
+      <p class="how3-sub">Три шага. Ничего не&nbsp;надо сортировать и&nbsp;заполнять шаблоны.</p>
+      <div class="how3-grid">
+        <div><img src="assets/gallery-to-book.jpg" alt="Галерея телефона превращается в книгу" width="1200" height="880" loading="lazy" /><b>01</b><h3>Вы&nbsp;присылаете ссылку на&nbsp;альбом</h3><p>Google Photos, iCloud, Яндекс.Диск или&nbsp;архив.</p></div>
+        <div><img src="assets/book-iphone-bows.webp" alt="Свёрстанный разворот книги о малыше" width="1400" height="752" loading="lazy" /><b>02</b><h3>Я&nbsp;верстаю каждую страницу</h3><p>Лучшие кадры, собранные по&nbsp;главам.</p></div>
+        <div><img src="assets/hero-book-gift-wrap.jpg" alt="Напечатанная книга в руках" width="900" height="1200" loading="lazy" /><b>03</b><h3>Вы&nbsp;утверждаете, я&nbsp;печатаю</h3><p>Два круга правок. Ничего не&nbsp;печатается, пока вы&nbsp;не&nbsp;скажете «да».</p></div>
+      </div>
+    </section>
+
+    <section class="section prt" id="print">
+      <h2><span class="hi">Н</span>апечатано, чтобы&nbsp;остаться.</h2>
+      <p class="prt-sub">Настоящая фотобумага, плотные страницы. Я&nbsp;проверяю каждую страницу перед печатью. Никаких логотипов типографии.</p>
+      <div class="prt-grid">
+        <div><img src="assets/hero-book-gift-wrap.jpg" alt="Книга в твёрдой обложке" loading="lazy" width="900" height="1200" /><h3>Твёрдая обложка <span>от +$69</span></h3><p>Классическая книга на&nbsp;полку.</p></div>
+        <div><img src="assets/hero-book-by-the-water.jpg" alt="Книга, раскрытая без сгиба" loading="lazy" width="900" height="1200" /><h3>Разворот без&nbsp;сгиба <span>от +$129</span></h3><p>Раскрывается полностью плоско. Фотография идёт через обе&nbsp;страницы.</p></div>
+      </div>
+      <p class="prt-ship">Печать занимает 3–5&nbsp;рабочих дней после того, как&nbsp;вы&nbsp;утвердите книгу, плюс доставка.</p>
+    </section>
+
+    <!-- ORDER -->
+    <section class="section order2" id="pricing"><span id="start"></span>
+      <h2><span class="hi">В</span>аша книга, от&nbsp;$29.</h2>
+      <p class="order2-sub">Свёрстана вручную, два&nbsp;круга правок включены.</p>
+      <form class="order2-box" id="bookForm">
+        <h3>Выберите книгу</h3>
+        <label class="o2-opt sel"><input type="radio" name="format" value="small" checked /><span class="o2-t"><b>Маленькая книга</b><small>До&nbsp;30&nbsp;страниц, около 60&nbsp;фотографий</small></span><span class="o2-p">$29</span></label>
+        <label class="o2-opt"><input type="radio" name="format" value="pdf" /><span class="o2-t"><b>Большая книга</b><small>До&nbsp;100&nbsp;страниц, около 200&nbsp;фотографий</small></span><span class="o2-p">$79</span></label>
+        <p class="o2-pages" style="text-align:left;margin:8px 0 4px">Хотите напечатать? Твёрдая обложка от&nbsp;+$69, разворот без&nbsp;сгиба от&nbsp;+$129. <a href="#print">Сравнить</a></p>
+        <label class="o2-opt o2-check"><input type="checkbox" name="picks" id="o2picks" /><span class="o2-t"><b>Огромный альбом?</b><small>Можно прислать до&nbsp;3000 фотографий вместо&nbsp;300. Лучшие для книги я&nbsp;выберу сама.</small></span><span class="o2-p">+$25</span></label>
+        <label class="o2-opt o2-check"><input type="checkbox" data-custom /><span class="o2-t"><b>Есть особая идея?</b><small>Ваши подписи, своя задумка по&nbsp;вёрстке. Скажу, если это&nbsp;будет стоить дороже.</small></span><span class="o2-p">Спросить</span></label>
+        <textarea class="o2-in o2-custom" data-custom-text rows="3" style="width:100%;box-sizing:border-box;min-height:76px;font:inherit;resize:vertical;margin:0 0 8px" maxlength="1000" placeholder="Например: добавить наши рукописные записки на каждую страницу" hidden></textarea>
+        <input class="o2-in" type="email" name="email" placeholder="Ваша почта" autocomplete="email" required />
+        <input type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;overflow:hidden" />
+        <input class="o2-in" type="url" name="album" placeholder="Ссылка на альбом, если уже есть (необязательно)" />
+        <select class="o2-in" name="type" aria-label="О чём книга?"><option value="">О&nbsp;чём книга? (необязательно)</option><option>Первый год малыша</option><option>Семейный альбом за год</option><option>Путешествие</option><option>История любви</option><option>Подарок</option><option>Корпоративный альбом</option><option>Другое</option></select>
+        <ul class="o2-doubts"><li>Я&nbsp;сама отвечаю на&nbsp;письма и&nbsp;сама вношу правки.</li><li>Ничего не&nbsp;печатается, пока вы&nbsp;не&nbsp;утвердите книгу.</li><li>Первый черновик не&nbsp;понравился? <b>Вернём деньги полностью</b>.</li></ul>
+        <button class="button button-dark o2-pay" id="payBtn" type="submit">Оставить заявку &rarr;</button>
+        <p class="o2-done" id="orderDone" hidden><b>Спасибо, заявка у&nbsp;меня.</b> Я&nbsp;напишу вам на&nbsp;почту и&nbsp;расскажу, как&nbsp;прислать фотографии.</p>
+        <p class="o2-note">После заявки пришлите ссылку на&nbsp;альбом. Черновик за&nbsp;48&nbsp;часов.</p>
+        <p class="o2-contact">Вопросы? <a href="mailto:hello@bylodelo.com">hello@bylodelo.com</a></p>
+      </form>
+    </section>
+
+    <!-- WHY -->
+    <section class="section how2" id="try">
+      <h2><span class="hi">3</span>000&nbsp;фотографий? <i>Не&nbsp;проблема.</i></h2>
+      <p class="how2-sub">Разбирать и&nbsp;подписывать ничего не&nbsp;нужно. Пришлите всё как&nbsp;есть.</p>
+      <div class="styles-loop"><video autoplay muted loop playsinline preload="metadata" width="640" height="409"><source src="assets/hero/styles-loop.mp4" type="video/mp4" /></video></div>
+      <div class="hv2-grid how2-chips"><div class="hv2-item"><span class="hv2-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Без&nbsp;сортировки</span></div><div class="hv2-item"><span class="hv2-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Без&nbsp;смазанных кадров</span></div><div class="hv2-item"><span class="hv2-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>По&nbsp;месяцам</span></div><div class="hv2-item"><span class="hv2-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>С&nbsp;короткими подписями</span></div></div>
+      <p class="try-approve" style="text-align:center">Каждую страницу вы&nbsp;утверждаете до&nbsp;печати.</p>
+    </section>
+
+    <section class="section faq2">
+      <details class="faq2-all"><summary>Вопросы и&nbsp;ответы <span>+</span></summary>
+      <div class="faq-list"><details><summary>Как это работает?</summary><p>Вы&nbsp;оставляете заявку, присылаете ссылку на&nbsp;альбом или&nbsp;архив, получаете первый черновик за&nbsp;48&nbsp;часов или&nbsp;быстрее, просите правки, печатаете, если&nbsp;захотите.</p></details><details><summary>Можно прислать ссылку на iCloud или Google Photos?</summary><p>Да, так проще всего. Подойдёт ссылка на&nbsp;iCloud, Google Photos, Google Drive или&nbsp;Яндекс.Диск, можно и&nbsp;архивом на&nbsp;почту. На&nbsp;айфоне выделите фотографии, нажмите «Поделиться», затем «Скопировать ссылку iCloud». Общий альбом лучше не&nbsp;использовать: Apple сжимает в&nbsp;нём фотографии, и&nbsp;в&nbsp;печати они выходят мягкими.</p></details><details><summary>Сколько фотографий присылать?</summary><p>До&nbsp;300&nbsp;фотографий одной ссылкой или&nbsp;архивом. Лучшие кадры для&nbsp;страниц я&nbsp;выберу сама. Альбом больше? Можно прислать до&nbsp;3000 за&nbsp;+$25.</p></details><details><summary>Вы используете нейросети?</summary><p>Только чтобы разобрать фотографии по&nbsp;папкам. Я&nbsp;никогда не&nbsp;меняю и&nbsp;не&nbsp;дорисовываю ваши кадры. Каждую страницу верстает и&nbsp;проверяет человек.</p></details><details><summary>Сколько это стоит?</summary><p>Маленькая книга до&nbsp;30&nbsp;страниц — $29, большая до&nbsp;100&nbsp;страниц — $79, обе в&nbsp;PDF, отбор фотографий и&nbsp;два круга правок включены. Печать оплачивается отдельно, после того как&nbsp;вы&nbsp;утвердите книгу.</p></details><details><summary>Сколько стоит печать?</summary><p>Оплачивается после того, как&nbsp;вы&nbsp;утвердите книгу. <b>Твёрдая обложка</b>, классическая книга на&nbsp;полку: $69 за&nbsp;маленькую, $119 за&nbsp;большую. <b>Разворот без&nbsp;сгиба</b>, раскрывается плоско, фотография идёт через обе&nbsp;страницы: $129 или&nbsp;$199. Дополнительный экземпляр для&nbsp;родных — $69.</p></details><details><summary>А если вёрстка не понравится?</summary><p>Напишите своими словами, что&nbsp;поправить. Два круга правок включены, каждый следующий — $25. Первый черновик не&nbsp;понравился и&nbsp;править не&nbsp;хочется? Вернём деньги полностью. Как только вы&nbsp;просите правки, следующая версия считается вторым черновиком и&nbsp;возврат уже не&nbsp;действует.</p></details><details><summary>Нужно ли разбираться в редакторе?</summary><p>Нет. Никаких редакторов, шаблонов и&nbsp;перетаскивания мышкой. Вы&nbsp;просто отвечаете на&nbsp;моё письмо.</p></details><details><summary>Мои фотографии никто не увидит?</summary><p>Да. Фотографии шифруются при&nbsp;передаче и&nbsp;хранении, используются только для&nbsp;вашей книги и&nbsp;удаляются после того, как&nbsp;вы&nbsp;её&nbsp;получите. Брали только PDF? Удаляются через 30&nbsp;дней после отправки.</p></details><details><summary>Когда я получу книгу?</summary><p>Первый черновик приходит за&nbsp;48&nbsp;часов или&nbsp;быстрее после того, как&nbsp;фотографии у&nbsp;меня. На&nbsp;правки у&nbsp;вас неделя. После того как&nbsp;вы&nbsp;утвердите книгу, печать занимает 3–5&nbsp;рабочих дней, плюс доставка.</p></details></div></details>
+    </section>
+
+    <section class="final-cta">
+      <div><h2>Дарите в&nbsp;<i>подарок?</i></h2><p>Вы&nbsp;платите сейчас, а&nbsp;фотографии мне пришлют в&nbsp;любой момент в&nbsp;течение полугода.</p><a class="button" href="#pricing">Подарить книгу, от&nbsp;$79 &rarr;</a></div>
+      <img src="assets/hero-book-xmas-tree.jpg" alt="Фотокниги под ёлкой" width="900" height="1200" loading="lazy" />
+    </section>
+  </main>
+
+  <script>if(matchMedia('(min-width:1024px)').matches){var q=document.querySelector('.faq2-all');if(q)q.open=true}</script>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+      <div class="footer-brand">
+        <span class="wordmark"><svg class="bd-flower" width="24" height="24" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="10" r="5" fill="#5f6d60" opacity=".85"/><circle cx="22" cy="14" r="5" fill="#5f6d60" opacity=".7"/><circle cx="20" cy="21" r="5" fill="#5f6d60" opacity=".6"/><circle cx="12" cy="21" r="5" fill="#5f6d60" opacity=".7"/><circle cx="10" cy="14" r="5" fill="#5f6d60" opacity=".85"/><circle cx="16" cy="16" r="3" fill="#d4a647"/></svg><span class="hi">Было</span>Дело</span>
+        <div class="footer-tagline">Фото / Истории / Люди / Навсегда</div>
+      </div>
+      </div>
+      <div class="footer-links">
+        <details class="footer-col"><summary>Книги</summary><div class="fc-links">
+          <a href="#books">Первый год малыша</a>
+          <a href="#books">Семейная книга</a>
+          <a href="#books">Книга о&nbsp;путешествии</a>
+          <a href="#books">История любви</a>
+          <a href="#books">Корпоративный альбом</a>
+        </div></details>
+        <details class="footer-col"><summary>О сервисе</summary><div class="fc-links">
+          <a href="#how">Как это&nbsp;работает</a>
+          <a href="#print">Печать и&nbsp;материалы</a>
+          <a href="#pricing">Цены</a>
+          <a href="#olga">Кто верстает</a>
+        </div></details>
+        <details class="footer-col"><summary>Контакты</summary><div class="fc-links">
+          <a href="mailto:hello@bylodelo.com">hello@bylodelo.com</a>
+        </div></details>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 <span class="hi">Было</span>Дело</div>
+  </footer>
+  <a class="sticky-cta" href="#pricing" aria-hidden="true" tabindex="-1">Заказать книгу, от $29 &rarr;</a>
+<script src="app.js?v=1"></script>
+<script src="flips.js?v=1"></script>
+</body>
+</html>
